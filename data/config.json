@@ -1,0 +1,29 @@
+{
+  "hostname": "radiowecker",
+  "wifi": {
+    "ssid": "YOUR_WIFI_SSID",
+    "password": "YOUR_WIFI_PASSWORD"
+  },
+  "time": {
+    "timezone": "Europe/Berlin",
+    "ntp": "pool.ntp.org"
+  },
+  "display": {
+    "type": "lcd2004",
+    "brightness": 120,
+    "i2c_address": "0x27",
+    "backlight": true,
+    "timeout": 300
+  },
+  "audio": {
+    "volume": 18,
+    "radio_volume": 18
+  },
+  "alarms": [
+    {
+      "enabled": true,
+      "time": "07:00",
+      "days": [1, 2, 3, 4, 5]
+    }
+  ]
+}
